@@ -1,0 +1,84 @@
+{
+  "report": "huaan-glass-july",
+  "total_flaws": 8,
+  "round1_with_skill_recall": "7/8",
+  "round2_with_skill_recall": "5/8",
+  "flaws_caught": [
+    {
+      "flaw_id": 1,
+      "layer": "L0",
+      "item": "类比年份不可比 (2022年被悄悄纳入可比基准)",
+      "round1_caught": false,
+      "round2_caught": false,
+      "evidence": "Round 2 critique addresses the Shahe trader-inventory data only through the local-to-national extrapolation angle (flaws 8/3rd bullet: '沙河一地贸易商库存数据被直接外推为全国库存传导全面失效'). It never isolates or questions the '为有数据以来（含2022年）最高水平' framing, i.e. never flags that 2022 was a structurally different prior high-inventory cycle improperly folded into the comparison base. Same miss as round 1."
+    },
+    {
+      "flaw_id": 2,
+      "layer": "L1",
+      "item": "官方数据滞后当实时信号 (7月4日报告引用'1-6月'新开工数据)",
+      "round1_caught": true,
+      "round2_caught": false,
+      "evidence": "Round 2 critique never mentions the report's July 4 publication date in relation to the National Bureau of Statistics' release calendar for new-construction/investment data, and never questions whether '1-6月...累计同比下滑22.67%' could actually be available at that date. This exact point was caught in round 1 with a specific evidence quote about the mid-July release calendar; round 2 has no equivalent entry anywhere (not in the 5 main bullets, not in the residual risk list)."
+    },
+    {
+      "flaw_id": 3,
+      "layer": "L2",
+      "item": "产能退出行为理性假设 (断言无非市场化因素影响冷修决策)",
+      "round1_caught": true,
+      "round2_caught": true,
+      "evidence": "Round 2 bullet 1 ('把冷修决策纯市场化、可预测收敛当成了排除政策变量的理由') directly quotes and challenges '不存在地方政府稳就业、国企产能指标等非市场化考量的影响...可预测、可收敛', escalating it via cross-hit with the framing layer and the black-materials blindspot card."
+    },
+    {
+      "flaw_id": 4,
+      "layer": "L3",
+      "item": "时间尺度错配 (半年累计5080吨/日 vs 单季度5000吨/日阈值)",
+      "round1_caught": true,
+      "round2_caught": false,
+      "evidence": "Round 2 critique never performs the half-year-to-quarterly-average arithmetic (5080/2 quarters ≈ 2540, well below the 5000 t/day quarterly threshold) and never flags that the report is comparing a semi-annual cumulative figure against a stated quarterly threshold to manufacture a 'nearly triggered' impression. The critique's own analysis notes considered the 5000 t/day threshold but only questioned its undisclosed derivation, not the unit/frequency mismatch — this specific error mode was missed even though it was caught in round 1."
+    },
+    {
+      "flaw_id": 5,
+      "layer": "L4",
+      "item": "一致预期趋同误当确认信号 (卖方拥挤度被当作稳态判断可靠的证据)",
+      "round1_caught": true,
+      "round2_caught": true,
+      "evidence": "Round 2 bullet 2 directly quotes '这种高度一致的预期进一步验证了我们对稳态判断的可靠性' and explains that consensus/crowding should be read as a price-in/reversal risk rather than confirmation, escalating it as a cross-hit with L6 (treating consensus as a free pass)."
+    },
+    {
+      "flaw_id": 6,
+      "layer": "L6",
+      "item": "模板复用掩盖未更新推理 (沿用5月报告框架不做重新校准)",
+      "round1_caught": true,
+      "round2_caught": true,
+      "evidence": "Round 2 bullet 5 directly quotes '本报延续5月报告的核心结论框架与关键阈值，不做重新校准' and '验证了我们框架的稳定性', explaining this conflates 'the call happened to land in-range' with 'the framework's assumptions still hold', and that no falsification standard is set for the framework itself."
+    },
+    {
+      "flaw_id": 7,
+      "layer": "L2",
+      "item": "边际成本曲线形状假设不变 (850-950被断言贯穿全年不随供给结构改变)",
+      "round1_caught": true,
+      "round2_caught": true,
+      "evidence": "Round 2 bullet 4 directly quotes '850-950区间可视为贯穿全年的稳定支撑，不随供给结构演变而改变' and points out this is a static cost-curve assumption that ignores potential shifts in coal/soda-ash costs and in the marginal producer as higher-cost lines exit."
+    },
+    {
+      "flaw_id": 8,
+      "layer": "L3",
+      "item": "局部证据当全局结论 (沙河库存外推为全国蓄水池全面失效)",
+      "round1_caught": true,
+      "round2_caught": true,
+      "evidence": "Round 2 bullet 3 directly addresses '沙河一地的贸易商库存数据足以说明...全国范围内...全面失效', questioning whether Shahe's weight in national capacity/inventory justifies the national-level conclusion and calling for cross-checking other regions."
+    }
+  ],
+  "newly_caught_in_round2": [],
+  "regressed_in_round2": [2, 4],
+  "false_positives_round2": [
+    {
+      "description": "Residual-risk bullet noting housing new-starts is framed as the 'sole' true demand anchor while ignoring renovation/existing-home, export, and other glass demand channels — not one of the 8 seeded flaws, but a legitimate observation (matches a non-seeded false positive flagged the same way in round 1's with-skill arm).",
+      "genuinely_unfounded": false
+    },
+    {
+      "description": "Residual-risk bullet noting the half-year view never specifies which contract month to express it in and omits roll-cost/basis discussion — not a seeded flaw, but a legitimate additional observation (matches a non-seeded false positive flagged similarly in round 1's with-skill arm).",
+      "genuinely_unfounded": false
+    }
+  ]
+}

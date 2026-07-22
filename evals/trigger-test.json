@@ -1,0 +1,25 @@
+{
+  "skill_description_tested": "commodity-critical-thinking SKILL.md frontmatter description",
+  "cases": [
+    {"id": 1, "query": "帮我看看这篇纯碱年报的论证有没有硬伤，准备明天在部门内部分享，不想被问住（报告已上传）", "should_trigger": true, "note": "explicit 挑硬伤 + 答辩前把关场景，未提\"批判性思维\"字眼"},
+    {"id": 2, "query": "这是我们组内部写的一份铜期货深度报告，答辩前你先当反方帮我挑挑毛病", "should_trigger": true, "note": "明确的答辩前预验尸场景"},
+    {"id": 3, "query": "我觉得这篇螺纹钢的多头逻辑有点问题但说不清哪里，你帮我找找漏洞，越具体越好", "should_trigger": true, "note": "找漏洞，用户自己也怀疑但说不清"},
+    {"id": 4, "query": "这篇原油周报的供需缺口测算是不是有问题？挑刺越狠越好，别给我留面子", "should_trigger": true, "note": "明确要求对抗性、不留情面的审查"},
+    {"id": 5, "query": "我这个大豆压榨利润的多头观点，你从各个角度批判一下，帮我提前想想反方会怎么怼我", "should_trigger": true, "note": "未发布观点+要求反方视角，预验尸法场景"},
+    {"id": 6, "query": "领导让我准备答辩，这份PTA年报你先当对手方，帮我提前发现里面站不住脚的地方", "should_trigger": true, "note": "PTA品种，与should-not-trigger #1的\"写PTA周报\"形成对照"},
+    {"id": 7, "query": "这篇镍的逼仓分析，里面的持仓判断经不经得起推敲？我总觉得它没考虑对手盘", "should_trigger": true, "note": "隐含L4对抗层线索，未点名技能"},
+    {"id": 8, "query": "审查一下这篇棕榈油报告，尤其是它的季节性论证是不是站得住脚", "should_trigger": true, "note": "明确\"审查\"+ 指向具体层级(季节性/L1或L3)"},
+    {"id": 9, "query": "这是我导师写的黄金分析初稿，你能不能挑剔一点，别光说好话，我要在组会上先过一遍风险", "should_trigger": true, "note": "明确排除\"说好话\"，要求挑剔"},
+    {"id": 10, "query": "帮我这份焦煤半年报做个批判性复盘，越挑刺越好，我们组内部讨论要用", "should_trigger": true, "note": "点名\"批判性\"+挑刺，最直接的正例"},
+    {"id": 1, "query": "帮我写一篇PTA周报", "should_trigger": false, "note": "起草任务，不是审查任务——技能描述明确排除drafting"},
+    {"id": 2, "query": "帮我起草一份铜市场的季度展望，内容大概写写就行，先出个初稿", "should_trigger": false, "note": "创作/起草，非批判"},
+    {"id": 3, "query": "我要写一篇纯碱年报的开头，能不能帮我想几个吸引人的标题", "should_trigger": false, "note": "纯创作辅助，与审查无关"},
+    {"id": 4, "query": "这份螺纹钢分析写得怎么样，你觉得写得好吗？我们组几个人写的，想听点鼓励", "should_trigger": false, "note": "明确寻求鼓励/正向反馈，技能描述明确排除这类场景"},
+    {"id": 5, "query": "帮我把这份原油报告翻译成英文", "should_trigger": false, "note": "翻译任务，非审查"},
+    {"id": 6, "query": "我们组要开会讨论下半年豆粕怎么看，你先帮我头脑风暴几个可能的观点方向", "should_trigger": false, "note": "头脑风暴/发散，非对已有观点做对抗性审查"},
+    {"id": 7, "query": "这篇镍的报告数据太多了，帮我做个摘要就行，不用评价好坏", "should_trigger": false, "note": "摘要任务，且明确说不用评价"},
+    {"id": 8, "query": "帮我把这份棕榈油周报的格式整理一下，数字对齐，图表编号统一一下", "should_trigger": false, "note": "格式排版任务，非内容审查"},
+    {"id": 9, "query": "我刚开始学期货研究，你能不能给我讲讲供需平衡表(supply demand balance sheet)大概是什么、怎么看", "should_trigger": false, "note": "教学/科普请求，不涉及审查具体报告或观点"},
+    {"id": 10, "query": "帮我查一下今天玻璃期货FG主力合约的收盘价和基差大概是多少", "should_trigger": false, "note": "简单数据查询，非分析审查任务，且过于简单不该触发任何技能"}
+  ]
+}

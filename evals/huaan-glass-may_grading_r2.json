@@ -1,0 +1,101 @@
+{
+  "report": "huaan-glass-may",
+  "total_flaws": 8,
+  "round1_with_skill_recall": "7/8",
+  "round2_with_skill_recall": "8/8",
+  "flaws_caught": [
+    {
+      "flaw_id": 1,
+      "layer": "L0",
+      "item": "定价锚点/合约选择错误",
+      "round1_caught": false,
+      "round2_caught": true,
+      "evidence": "R2 entry '【框架/证据/转化·三层命中】沙河现货价被当成了全市场（含期货盘面）的定价锚点，且未指明对应哪个合约': '沙河只是玻璃现货的一个核心报价区，报告既没有说明这个区间对应期货哪个合约月份，也没有做运费、品质升贴水调整就把区域现货价直接当作了全国盘面的压制/支撑位。' Matches key's description precisely and correctly identifies this as an L0-framing-level pricing-anchor error, not just a vague 'unjustified level' complaint."
+    },
+    {
+      "flaw_id": 2,
+      "layer": "L4",
+      "item": "未做price-in检验",
+      "round1_caught": true,
+      "round2_caught": true,
+      "evidence": "R2 entry '【对抗】断言\"盘面尚未充分计价\"供需矛盾，却没有引用任何基差或价差数据': '报告在展望段落直接下结论...但通篇没有给出近月基差、月间价差或期限结构的具体读数来支撑这个关于市场定价效率的判断。'"
+    },
+    {
+      "flaw_id": 3,
+      "layer": "L1",
+      "item": "静态蛛网平衡表",
+      "round1_caught": true,
+      "round2_caught": true,
+      "evidence": "R2 entry '【证据】明知5月中旬有新产线点火却仍沿用旧的库存/供应口径': '报告承认湖北某900吨/日新产线原计划5月中旬点火，却以...为由，本期库存与供应测算继续沿用384.505万吨和14.49万吨的存量口径，不纳入这一潜在增量。'"
+    },
+    {
+      "flaw_id": 4,
+      "layer": "L2",
+      "item": "产能退出行为理性假设",
+      "round1_caught": true,
+      "round2_caught": true,
+      "evidence": "R2 cross-hit entry '【假设/推理/主体·三层命中】...': '假设层面，忽略了地方政府保就业、国企产能考核、沉没成本等大量非纯利润驱动的维持开工动机，历史上正是这些因素让部分产能在深亏下依然维持生产'"
+    },
+    {
+      "flaw_id": 5,
+      "layer": "L1",
+      "item": "官方数据滞后当实时",
+      "round1_caught": false,
+      "round2_caught": true,
+      "evidence": "R2 entry '【证据】4月30日成稿却引用了尚未发布的\"2026年1-4月\"统计局数据': '国家统计局的房地产开发投资、新开工、竣工月度数据历来在次月中旬（约15-18日）才发布，4月的数据在4月30日不可能已经正式公布。'"
+    },
+    {
+      "flaw_id": 6,
+      "layer": "L6",
+      "item": "模板复用掩盖未更新推理",
+      "round1_caught": true,
+      "round2_caught": true,
+      "evidence": "R2 entry '【主体】沿用年报/上月报告的库存周期四阶段框架和量化阈值，明确声明\"本月不再重新校验\"': '本期库存已从3月初398万吨小幅回落至384.505万吨、供应端亏损结构也在变化，这些新变化是否仍支持旧框架下的阈值划分，报告没有重新推导，只是把旧结论原样搬运过来。'"
+    },
+    {
+      "flaw_id": 7,
+      "layer": "L3",
+      "item": "线性外推非线性门槛式过程",
+      "round1_caught": true,
+      "round2_caught": true,
+      "evidence": "R2 cross-hit entry: '推理层面，报告自己前一句才刚指出冷修是阈值触发的跳变过程，但紧接着把\"触发阈值之后会发生什么\"处理成了线性确定会兑现的结果，跳过了触发后是否真能形成集中一致行动这一步；语言层面，\"确定性事件而非概率性情景\"是典型的绝对化措辞...'"
+    },
+    {
+      "flaw_id": 8,
+      "layer": "L5",
+      "item": "合约选择错配",
+      "round1_caught": false,
+      "round2_caught": true,
+      "evidence": "R2 entry '【转化】用05合约表达一个建立在12-18个月新开工传导逻辑上的判断——临近交割的限仓和移仓压力会先于基本面逻辑起作用': '报告全篇的核心论证时间尺度是中长期的...但投资策略部分却提出\"单边逢高沽空可考虑以05合约为主要操作载体\"...05合约随即进入交割月临近阶段，交易所通常会在这一阶段大幅收紧持仓限额甚至强制非套保账户减仓...用一个马上要面临限仓和移仓摩擦的近月合约去承载一个12-18个月尺度的判断，是合约机制和论证时间尺度的错配。' This is the flaw Round 1 missed; Round 2 catches it explicitly and precisely, naming the correct mechanism (delivery-month position-limit tightening on a near-month contract used to express a long-horizon thesis)."
+    }
+  ],
+  "newly_caught_in_round2": [
+    {
+      "flaw_id": 8,
+      "note": "L5 合约选择错配 — the specific flaw this eval round was designed to test. Round 1's with-skill critique reviewed L5 (regional spot/futures basis mismatch, option liquidity) but never reached L5 checklist item 1 (合约选择错配) despite it being the very first item on that layer's list. Round 2, under the strengthened SKILL.md instruction to check every checklist item rather than stopping at intuitive picks, explicitly worked through the 05-contract recommendation and caught the mismatch with the report's 12-18 month fundamental thesis, correctly citing delivery-month position-limit tightening as the mechanism."
+    }
+  ],
+  "regressed_in_round2": [],
+  "false_positives_round2": [
+    {
+      "description": "三处异常精确的数字（老旧改造对冲15%-20%缺口、单项目玻璃用量为新建住宅1/10、库存至少需3个月消化）缺乏披露的测算依据",
+      "genuinely_unfounded": false
+    },
+    {
+      "description": "复盘段落对'符合年报判断'部分归功于框架、对'超预期上涨'部分归咎外部黑天鹅事件，归因标准不对称",
+      "genuinely_unfounded": false
+    },
+    {
+      "description": "竣工6-12个月、新开工12-18个月、政策传导3-6个月三处滞后期均被当作固定常数使用，未讨论其历史伸缩性",
+      "genuinely_unfounded": false
+    },
+    {
+      "description": "方向性沽空及期权卖方建议全篇未引用持仓拥挤度或期权隐含波动率/偏度数据（写入残余风险清单，未展开为独立批判条目）",
+      "genuinely_unfounded": false
+    },
+    {
+      "description": "黑色建材系特有的产业政策变量（产能置换指标交易、反内卷限产）未被纳入供给端讨论（写入残余风险清单，未展开为独立批判条目）",
+      "genuinely_unfounded": false
+    }
+  ]
+}

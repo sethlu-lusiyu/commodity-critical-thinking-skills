@@ -1,0 +1,5 @@
+# Raw commercial research report PDFs — copyrighted paid content, not for redistribution
+inputs/reports/
+
+# Local Claude Code tooling config, not relevant to the project
+.claude/

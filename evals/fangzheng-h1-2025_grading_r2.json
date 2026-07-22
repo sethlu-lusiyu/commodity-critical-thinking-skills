@@ -1,0 +1,72 @@
+{
+  "report": "fangzheng-h1-2025",
+  "total_flaws": 8,
+  "round1_with_skill_recall": "8/8",
+  "round2_with_skill_recall": "8/8",
+  "flaws_caught": [
+    {
+      "flaw_id": 1,
+      "layer": "L2",
+      "round1_caught": true,
+      "round2_caught": true,
+      "evidence": "Critique item 1 ('把一条本该随原燃料结构浮动的成本区间，写成了单一固定数字'): explicitly notes the report's own description of differential profitability by fuel type (coal/petcoke/gas) implies a cost range, not a fixed line, and flags that the soda-ash price forecast (1000-1050) implies feedstock cost should move too but the 1250 line is never revisited. Same core mechanism as the key (static number substituted for a dynamic range)."
+    },
+    {
+      "flaw_id": 2,
+      "layer": "L2",
+      "round1_caught": true,
+      "round2_caught": true,
+      "evidence": "Critique item 2 ('用滞后期的下限当成精确排期依据'): names the 12-month/4-month figures as lower bounds treated as fixed constants, points out the report uses the longer 12-month new-build timeline to argue Q4 supply is manageable while ignoring the faster 4-month cold-repair channel that the report itself says has 1.6万吨 of capacity waiting -- matches key's description of a fixed-lag-period being misused to support a precise, unwarranted optimistic timeline."
+    },
+    {
+      "flaw_id": 3,
+      "layer": "L1",
+      "round1_caught": true,
+      "round2_caught": true,
+      "evidence": "Critique item 3: 'seasonally-unadjusted single-month MoM figure dressed up as an inflection/bottoming signal', explicitly citing the seasonal pattern visible in the report's own chart (Feb-June historical run-up) and requesting comparison against 5-year seasonal averages. Matches key almost exactly."
+    },
+    {
+      "flaw_id": 4,
+      "layer": "L2",
+      "round1_caught": true,
+      "round2_caught": true,
+      "evidence": "Critique item 4: notes 'maintain at current high level' quietly upgraded to 'expand further', flags the single-variable (price advantage) linear extrapolation, explicitly calls out missing discussion of anti-dumping/trade-remedy risk from importing countries and export-rebate policy risk, and highlights the net-import-to-net-export swing as the point needing the most scrutiny. Matches key's core mechanism (removed constraint language, unjustified escalation, no policy-risk space)."
+    },
+    {
+      "flaw_id": 5,
+      "layer": "L3",
+      "round1_caught": true,
+      "round2_caught": true,
+      "evidence": "Critique item 5 ('对一个报告自己承认存在阈值效应的供给过程，做了线性外推并给出精确数字'): directly points out the section 4 linear extrapolation to precise figures (1800万重量箱 / 11500万重量箱) contradicts the report's own section 2 statement that cold-repair/restart is threshold-triggered, not continuous. This is the exact mechanism in the key (linear extrapolation of a self-acknowledged non-linear/threshold process), marked as fatal severity."
+    },
+    {
+      "flaw_id": 6,
+      "layer": "L6",
+      "round1_caught": true,
+      "round2_caught": true,
+      "evidence": "Critique item 6 ('1000-1050元的窄幅区间预测，与报告自身展示的历史波动幅度明显对不上'): explicitly cites the report's own seasonality chart showing 1500-3600 yuan historical range over 5 years plus the 2025 H1 swing from ~1600 to below 1200, contrasts this against the 50-yuan-wide forecast band, and flags the missing sensitivity disclosure. Round 1 also caught this (labeled 'L6第三条'), but round1's evidence trail didn't reference the report's own historical volatility chart, only the black-box methodology-transparency angle -- round2's version ties the critique more concretely to the report's own data, a modest strengthening rather than a first-time catch."
+    },
+    {
+      "flaw_id": 7,
+      "layer": "L4",
+      "round1_caught": true,
+      "round2_caught": true,
+      "evidence": "Critique item 7 ('断言尚未充分计价却没有引用任何计价证据'): directly states the report asserts prices are 'not yet fully priced in' and recommends 'add to positions on rallies' without citing basis, inter-month spreads, position percentile, or implied volatility data -- and explicitly notes prices have already broken multi-year lows, which is exactly the situation requiring this kind of check. Round 1 also caught this precisely (labeled 'L4第二条'); round2 reproduces the same substantive catch, essentially unchanged."
+    },
+    {
+      "flaw_id": 8,
+      "layer": "L0",
+      "round1_caught": true,
+      "round2_caught": true,
+      "evidence": "Critique item 8 + cross-hit section: flags the policy-de-capacity scenario being excluded without justification, explicitly quotes the contradiction with the closing risk disclosure ('密切关注环保能耗用水指标层面的政策变化'), and escalates via a three-layer cross-hit (framing/assumption/absolutist-wording) to fatal severity. Matches key closely, including the self-contradiction point."
+    }
+  ],
+  "newly_caught_in_round2": [],
+  "regressed_in_round2": [],
+  "false_positives_round2": [
+    {
+      "description": "Residual risk list item noting the hedge recommendation doesn't specify a contract month or roll-cost, and that position crowding among speculative shorts isn't discussed. These are genuine, defensible observations (L5 contract/roll-cost gap; L4 crowded-trade gap) grounded in real gaps in the report, not fabricated issues -- but they are not among the 8 seeded flaws, so they read as 'extra' findings beyond the ground truth.",
+      "genuinely_unfounded": false
+    }
+  ]
+}

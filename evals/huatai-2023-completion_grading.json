@@ -1,0 +1,122 @@
+{
+  "report": "huatai-2023-completion",
+  "total_flaws": 8,
+  "baseline": {
+    "flaws_caught": [
+      {
+        "flaw_id": 1,
+        "layer": "L0",
+        "caught": false,
+        "evidence": "Baseline quotes the '主要矛盾...权重居于其次' sentence only in its restatement of the report's thesis (总体判断 section) but never challenges the primacy claim itself or compares it against the report's own supply-side elasticity numbers. No dedicated critique point exists."
+      },
+      {
+        "flaw_id": 2,
+        "layer": "L1",
+        "caught": true,
+        "evidence": "'\"华南地区保交楼交付比例从3月的27%提升至5月的56%\"，仅是一个区域两个月的数据，报告却直接推出\"这一进度充分说明全国保交楼交付节奏已明显加快\"...报告没有给出全国口径的交付比例数据做对照。'"
+      },
+      {
+        "flaw_id": 3,
+        "layer": "L2",
+        "caught": false,
+        "evidence": "Baseline only notes a tension between the self-correction claim and the need to actively suppress price ('这两处对供给自我调节能力的判断存在一定张力,报告没有说明为什么这个自我修正机制...会失效或滞后'), but never challenges the assumption of swift/rational cold-repair itself (sunk costs, non-profit-driven maintenance motives, historically slow/dispersed exit) — the opposite emphasis from the key flaw."
+      },
+      {
+        "flaw_id": 4,
+        "layer": "L2",
+        "caught": true,
+        "evidence": "'报告将...\"新开工到竣工约2年的固定传导周期\"...直接以固定二字断言...报告自己承认当前竣工的高增长主要是保交楼专项资金推动烂尾、延期项目集中交付的结果...其交付时点由政策/资金到位节奏决定，而非简单地由2年前的新开工面积决定。'"
+      },
+      {
+        "flaw_id": 5,
+        "layer": "L3",
+        "caught": false,
+        "evidence": "Baseline only has a generic complaint about certainty language and missing scenario/probability analysis applied to the whole report ('论证中充斥高确定性措辞，但缺乏情景分析和概率权重'); it never isolates the specific unfalsifiable claim '本轮竣工高峰已于二季度确立' or frames it as a falsifiability problem for that timing assertion specifically. Too vague/general to count as catching this specific flaw."
+      },
+      {
+        "flaw_id": 6,
+        "layer": "L4",
+        "caught": false,
+        "evidence": "No point in the baseline critique addresses whether the market has already priced in ('计价') the near-far spread logic; basis/spread/positioning data are never mentioned."
+      },
+      {
+        "flaw_id": 7,
+        "layer": "L5",
+        "caught": true,
+        "evidence": "'报告没有解释清楚\"近强远弱\"这个基本面判断具体是如何转化为\"做多01\"这个交易动作的（例如是做多月间价差还是单边多单，报告写的是\"多单\"而非价差头寸）。'"
+      },
+      {
+        "flaw_id": 8,
+        "layer": "L6",
+        "caught": true,
+        "evidence": "'用\"世茂、阳光两家房企交付比例分别提升17.6和18.1个百分点\"来印证...存在明显的样本选择偏差（cherry-picking）风险——不排除是挑选了数据表现较好的案例来强化既定结论。'"
+      }
+    ],
+    "recall": "4/8",
+    "false_positives": [
+      {
+        "description": "Points about PV-glass/soda-ash demand competition, missing sensitivity analysis, false precision of decimal-point figures, and the internal tension between current accelerating completions and the fixed-lag model are all additional observations not in the key, but they are substantively well-founded (not fabricated or wrong) — not genuine false positives.",
+        "genuinely_unfounded": false
+      }
+    ]
+  },
+  "with_skill": {
+    "flaws_caught": [
+      {
+        "flaw_id": 1,
+        "layer": "L0",
+        "caught": true,
+        "evidence": "'报告在策略摘要中直接断言\"竣工需求断档是决定价格重心的主要矛盾，供给端复产与成本下移仅是确认性佐证，权重居于其次\"，但这个权重排序没有经过任何边际贡献测算就被断言为结论前提...报告自己给出的供给端数据其实弹性很大...这部分对库存平衡表的边际贡献未必小于\"竣工断档\"。'"
+      },
+      {
+        "flaw_id": 2,
+        "layer": "L1",
+        "caught": true,
+        "evidence": "'报告用\"华南地区保交楼交付比例从3月的27%提升至5月的56%\"这一单一区域两个月的数据，直接推出\"这一进度充分说明全国保交楼交付节奏已明显加快\"...报告未给出这两个样本在全国保交楼体系中的权重或代表性说明。'"
+      },
+      {
+        "flaw_id": 3,
+        "layer": "L2",
+        "caught": false,
+        "evidence": "The with-skill critique's closest related point (L3 '忽略反馈环将变量当作外生') only notes an unexplained tension between the self-correction claim and the need for active price suppression ('报告没有说明为什么这一轮周期里自我修正机制会\"失灵\"或\"滞后\"'). It never argues the opposite/correct direction — that assuming swift, rational, decisive cold-repair is itself unrealistic due to sunk costs and non-economic exit motives. Despite layer-2-assumptions.md item 5 ('产能退出行为理性假设') matching this flaw almost verbatim, no entry in the output applies it."
+      },
+      {
+        "flaw_id": 4,
+        "layer": "L2",
+        "caught": true,
+        "evidence": "'报告把\"新开工到竣工约2年\"当作固定传导周期直接使用...这一滞后期本身会随保交楼政策力度、资金到位速度等因素明显伸缩，是变量而非常数...报告在解释\"现在\"竣工为何逆势走强时用的是政策驱动逻辑，但预测\"四季度\"竣工为何断崖式下滑时又切换回机械的2年固定传导模型。' (severity: 致命)"
+      },
+      {
+        "flaw_id": 5,
+        "layer": "L3",
+        "caught": true,
+        "evidence": "'报告没有为\"保交楼资金持续加码/延期\"这类同样合理的替代情景分配任何概率权重，只给出单一确定性叙事...如果保交楼专项资金在四季度继续追加或延续，\"断崖式回落\"的时点和幅度都可能与报告的单一情景假设产生偏差，报告的结论目前不具备可证伪的情景区分' combined with the dedicated L3 entry '未设证伪条件的结论' explicitly flagging missing falsifiability/trigger thresholds for the timing claims."
+      },
+      {
+        "flaw_id": 6,
+        "layer": "L4",
+        "caught": true,
+        "evidence": "'报告断言\"当前市场尚未充分计价竣工峰值回落及成本下移这一逻辑\"，但通篇没有引用任何基差、月差或持仓数据来支撑这一判断，仿佛现价是在真空中形成的。'"
+      },
+      {
+        "flaw_id": 7,
+        "layer": "L5",
+        "caught": true,
+        "evidence": "'报告的论据本质上是比价/价差逻辑（近强远弱、价差走扩），结论却直接给出01合约的单边买入建议，没有讨论价差交易（如09-01正套或反套）是否能更干净地隔离这一逻辑...如果直接做多01合约，除了承担\"近强远弱\"这个相对判断之外，还额外承担了玻璃整体价格水平的绝对风险。'"
+      },
+      {
+        "flaw_id": 8,
+        "layer": "L6",
+        "caught": true,
+        "evidence": "'报告只引用华南地区、世茂、阳光这类方向一致（均指向\"保交楼加速兑现\"）的细分数据，同期是否存在其他区域交付进度滞后、或其他房企保交楼进度不及预期的反例，报告只字未提...这是一种典型的\"挑数据支持已有结论\"模式。'"
+      }
+    ],
+    "recall": "7/8",
+    "false_positives": [
+      {
+        "description": "Additional points not in the key — capacity-swap policy constraint on new float-glass lines (L2), threshold-triggered/non-linear restart dynamics for the 17.5万吨 daily-melt estimate (L3), positioning-crowdedness check (L4), absolutist wording critique and false-precision-of-point-forecasts critique (L6) — are all substantively well-founded, factually reasonable applications of the skill's error patterns to this report, not fabricated or wrong claims.",
+        "genuinely_unfounded": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "report": "nanhua-2026h2",
+  "total_flaws": 7,
+  "round1_with_skill_recall": "4/7",
+  "round2_with_skill_recall": "7/7",
+  "flaws_caught": [
+    {
+      "flaw_id": 1,
+      "layer": "L6",
+      "round1_caught": false,
+      "round2_caught": true,
+      "evidence": "Round 2 dedicated bullet: '湖北\"12条产线、4500吨/日\"是把一句测算包装成了确定的供应增量来源' — explicitly quotes the report's own hedge ('综合各方产线排产及调研信息测算') and calls out that a soft estimate was dressed up as a precise, certain number with no confidence interval or contingency for delay, and separately flags the policy-timeline-unchanged assumption. This is a standalone L6 finding about the number's own false precision, not (as in Round 1) merely using the number as an input to a different downstream critique. Matches the key's core point directly."
+    },
+    {
+      "flaw_id": 2,
+      "layer": "L1",
+      "round1_caught": true,
+      "round2_caught": true,
+      "evidence": "Round 2 bullet: '\"3-4月表需环比骤降近15%\"未剔除季节性就被定性为\"非季节性扰动\"' — flags that the 3-year comparison sample is too small, that the rest of the report uses seasonal/yoy framing elsewhere, and that no historical distribution was shown to justify ruling out seasonality. Matches key's core point."
+    },
+    {
+      "flaw_id": 3,
+      "layer": "L2",
+      "round1_caught": true,
+      "round2_caught": true,
+      "evidence": "Round 2 bullet explicitly contrasts glass section's admission that exit is slow ('产业出清之路预计依旧缓慢') with soda ash section's reinstated 'rational orderly exit' assumption, calling out the unexplained double standard. Matches key's core point."
+    },
+    {
+      "flaw_id": 4,
+      "layer": "L3",
+      "round1_caught": false,
+      "round2_caught": true,
+      "evidence": "Round 2 bullet: '把\"2027年投产\"直接等同于\"2027年全部达产\"，抹去了新建装置的爬坡期' — directly names the 投产/达产 conflation for 金山湖北潜江 and 中盐化工奈曼旗天然碱 projects and identifies it as compressing a multi-year ramp-up into a single year. This is the specific mechanism the key describes, not just a time-scale-mismatch point about 2027 being out of window (which is what Round 1's near-miss was)."
+    },
+    {
+      "flaw_id": 5,
+      "layer": "L4",
+      "round1_caught": true,
+      "round2_caught": true,
+      "evidence": "Round 2 bullet: 纯碱'确定性较强的机会，无需过多担心阶段性反弹风险' flagged as ignoring that the oversupply view is itself a widely-traded consensus ('市场反复交易过剩的事实和预期'), with no positioning/concentration data cited to check for crowding. Matches key's core point, and additionally cross-hit with L6 absolutist wording."
+    },
+    {
+      "flaw_id": 6,
+      "layer": "L5",
+      "round1_caught": true,
+      "round2_caught": true,
+      "evidence": "Round 2 bullet explicitly calls out that the 2609→2701 roll recommendation never discusses whether the spread is contango/backwardation or how roll cost would erode/add to returns. Matches key's core point."
+    },
+    {
+      "flaw_id": 7,
+      "layer": "L0",
+      "round1_caught": false,
+      "round2_caught": true,
+      "evidence": "Round 2 bullet: '日熔14.4-14.6万吨\"分水岭\"把一个依赖单点需求假设的动态平衡线当成了固定阈值' — explicitly states the threshold is a function of the demand-decline assumption, that the report itself already missed once on this exact type of forecast (H1 realized worse than the 'neutral' -5% estimate), and that no sensitivity analysis was given for how the threshold would shift if the demand assumption were off. This directly matches the key's 'static benchmark vs dynamic target' point, unlike Round 1's near-miss which only questioned the reliability of the underlying demand forecast without naming the static/dynamic framing error itself."
+    }
+  ],
+  "newly_caught_in_round2": [1, 4, 7],
+  "regressed_in_round2": [],
+  "false_positives_round2": []
+}

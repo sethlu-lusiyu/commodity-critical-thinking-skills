@@ -1,0 +1,138 @@
+{
+  "report": "huaan-glass-july",
+  "total_flaws": 8,
+  "baseline": {
+    "flaws_caught": [
+      {
+        "flaw_id": 1,
+        "layer": "L0",
+        "caught": false,
+        "evidence": "Baseline never addresses the 2022-comparability issue (report folding 2022, a prior high-inventory cycle with different structural causes, into the 'highest since records began' claim). Not mentioned anywhere in the baseline critique."
+      },
+      {
+        "flaw_id": 2,
+        "layer": "L1",
+        "caught": false,
+        "evidence": "Baseline never raises the July 4 report date vs. citing '1-6月' (full H1) NBS-style new-construction data that would not yet be officially published. No mention of data publication timing anywhere in the baseline critique."
+      },
+      {
+        "flaw_id": 3,
+        "layer": "L2",
+        "caught": true,
+        "evidence": "\"这句话把'不存在非市场化因素'当作既定事实直接断言，但并未给出任何证据支持——现实中玻璃行业存在国企产线、地方保就业诉求等因素...这是论证中最脆弱的一环：结论的确定性建立在一个作者自己选择相信、却未经检验的前提上。\""
+      },
+      {
+        "flaw_id": 4,
+        "layer": "L3",
+        "caught": true,
+        "evidence": "\"5080吨/日是上半年（两个季度）的累计净减少，而门槛定义是'单季度'。如果把半年数据平均到季度，大约只有2500吨/日左右，明显低于5000吨/日的门槛，而不是'非常接近'...同一个数据，在文章前半部分被定性为'收缩力度有限'，后半部分却被定性为'非常接近临界点'，缺乏统一口径。\""
+      },
+      {
+        "flaw_id": 5,
+        "layer": "L4",
+        "caught": true,
+        "evidence": "\"用'大家都这么想'来证明'我们想得对'，是把从众心理误当作验证依据，而且与报告自身对拥挤交易风险的警示自相矛盾。\""
+      },
+      {
+        "flaw_id": 6,
+        "layer": "L6",
+        "caught": true,
+        "evidence": "\"一次预测命中并不能'验证框架稳定'，尤其当报告后文自己承认'情绪退潮后价格击穿前期底部，二次探底幅度更大'...这是一处内部自相矛盾：一边说走势验证了框架，一边承认价格已经跌破框架设定的支撑位。\" (Catches the core issue -- unjustified non-recalibration/anchoring -- though via different supporting detail than the key's 'deleted worse-than-expected caveat'.)"
+      },
+      {
+        "flaw_id": 7,
+        "layer": "L2",
+        "caught": true,
+        "evidence": "\"报告一边论证供给结构会变化，一边又断言由此产生的价格支撑位不会变化，逻辑上难以自洽。\""
+      },
+      {
+        "flaw_id": 8,
+        "layer": "L3",
+        "caught": true,
+        "evidence": "\"用单一区域贸易商库存的同比数据，跳跃到'全国范围内''全面失效'这样的总量结论...属于以偏概全的推理漏洞。\""
+      }
+    ],
+    "recall": "6/8",
+    "false_positives": [
+      {
+        "description": "Critique of '唯一且真实的需求之锚' (housing starts framed as the *only* real demand driver, ignoring renovation/completion-driven demand, non-residential construction, exports, PV/auto glass) -- not one of the 8 seeded flaws, but a legitimate and correct observation about the report.",
+        "genuinely_unfounded": false
+      },
+      {
+        "description": "Critique that the report lacks scenario/probability analysis for upside risks and gives only a base case -- not a seeded flaw, but a fair and valid observation.",
+        "genuinely_unfounded": false
+      },
+      {
+        "description": "Critique of false precision in '382.215万吨' inventory figure -- not a seeded flaw; a minor but not incorrect observation.",
+        "genuinely_unfounded": false
+      }
+    ]
+  },
+  "with_skill": {
+    "flaws_caught": [
+      {
+        "flaw_id": 1,
+        "layer": "L0",
+        "caught": false,
+        "evidence": "The with-skill critique never isolates the 2022-comparability issue specifically; its Shahe-related entries (L1-a) address the local-to-national extrapolation problem (flaw 8) but do not flag that 2022 (a structurally different prior high-inventory cycle) was folded into the historical-extreme comparison."
+      },
+      {
+        "flaw_id": 2,
+        "layer": "L1",
+        "caught": true,
+        "evidence": "\"报告落款日期为2026年7月4日，却引用了'1-6月房屋新开工面积累计同比下滑22.67%...'这类完整半年度的统计局口径数据；国家统计局的固定资产投资/房地产统计月报通常在次月中旬（约7月15-18日前后）才发布，7月4日不太可能拿到官方最终版的6月单月及上半年累计数据。\""
+      },
+      {
+        "flaw_id": 3,
+        "layer": "L2",
+        "caught": true,
+        "evidence": "\"报告用纯市场化的'囚徒困境'博弈框架分析黑色建材系供给侧问题，同时明确断言'不存在地方政府稳就业、国企产能指标等非市场化考量的影响'，把这个未经证实的断言当作既定事实来支撑'博弈结果可预测、可收敛'的结论。\""
+      },
+      {
+        "flaw_id": 4,
+        "layer": "L3",
+        "caught": true,
+        "evidence": "\"同一个5080吨/日的数字，在报告'二、估值端'部分被定性为'供给端收缩力度有限...'，在'三、关键驱动'部分却被重新定性为'非常接近临界点'...若把半年累计数字折算为季度均值（约2500-2600吨/日），实际上远低于5000吨/日的单季度门槛。\""
+      },
+      {
+        "flaw_id": 5,
+        "layer": "L4",
+        "caught": true,
+        "evidence": "\"把市场一致预期直接当作自身判断被验证的证据，而不是当作风险信号...一致预期趋同恰恰意味着该信息大概率已被price in，剩余edge有限。\""
+      },
+      {
+        "flaw_id": 6,
+        "layer": "L6",
+        "caught": true,
+        "evidence": "\"报告开篇宣称...'不做重新校准'，但同一篇报告的复盘部分又承认'情绪退潮后价格击穿前期底部，二次探底幅度更大'...850-950/1050-1150 这两个区间与5月报告完全相同，却没有交代新增产线退出、成本结构变化等信息如何被滚动纳入这次的区间测算。\" Also explicitly cross-referenced to L6 anchoring/template-reuse in the escalation section."
+      },
+      {
+        "flaw_id": 7,
+        "layer": "L2",
+        "caught": true,
+        "evidence": "\"报告断言煤制气产线...'贯穿全年的稳定支撑，不随供给结构演变而改变'，但报告在同一节里刚论证过天然气、石油焦产线若加速退出会改变供给结构...这是一个内部自相矛盾的静态成本曲线假设。\""
+      },
+      {
+        "flaw_id": 8,
+        "layer": "L3",
+        "caught": true,
+        "evidence": "\"报告用沙河一个产区的贸易商库存同比数据（+101%），直接外推出'全国范围内厂家库存均无法向终端有效传导...全面失效'这一全国性结论，中间没有其他产区（华东、华中、华南）库存传导情况的交叉验证。\""
+      }
+    ],
+    "recall": "7/8",
+    "false_positives": [
+      {
+        "description": "L0 finding that the report gives only a base case with no probability weighting for upside/policy-driven rally scenarios -- not a seeded flaw, but a valid observation given the report's own account of two such rallies in H1.",
+        "genuinely_unfounded": false
+      },
+      {
+        "description": "L3 finding that '唯一且真实的需求之锚' overstates housing starts as the sole demand driver, ignoring renovation/non-residential/export/PV-glass demand -- not a seeded flaw, but a legitimate additional observation.",
+        "genuinely_unfounded": false
+      },
+      {
+        "description": "L5 finding that the 850-950/1050-1150 price bands are not tied to a specific contract month and that no basis/implied-volatility price-in check was done before recommending continued option-selling -- not a seeded flaw, but a valid additional observation.",
+        "genuinely_unfounded": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "report": "huaan-glass-may",
+  "total_flaws": 8,
+  "baseline": {
+    "flaws_caught": [
+      {
+        "flaw_id": 1,
+        "layer": "L0",
+        "caught": false,
+        "evidence": "Baseline point 9 only says the 1300 resistance level 'lacks justification' ('1300元/吨的上方压制位是如何得出的，全文没有任何解释'), which is a different, vaguer complaint than the key's specific point about conflating a single region's spot price with a market-wide/futures anchor without specifying the contract month or making basis/quality adjustments. Not caught."
+      },
+      {
+        "flaw_id": 2,
+        "layer": "L4",
+        "caught": false,
+        "evidence": "Baseline critique contains no discussion of basis, spread, term structure, or whether the market has already priced in the supply/demand narrative. Not caught."
+      },
+      {
+        "flaw_id": 3,
+        "layer": "L1",
+        "caught": true,
+        "evidence": "Baseline point 6: '报告提到湖北某大型玻璃集团日熔量约900吨的新产线原计划5月中旬点火投产...但以...为由，未纳入库存与供应测算...至少应给出若如期点火,对5月供给端的边际影响的敏感性说明'"
+      },
+      {
+        "flaw_id": 4,
+        "layer": "L2",
+        "caught": true,
+        "evidence": "Baseline point 4: '...隐含假设所有厂商决策高度同质、完全按利润最大化逻辑行事、不存在地方政府保就业/保产值等非市场化干预...现实中冷修决策存在明显的异质性（成本结构、股东背景、地方政策支持力度都不同)，一致性冷修的假设缺乏证据支撑'"
+      },
+      {
+        "flaw_id": 5,
+        "layer": "L1",
+        "caught": false,
+        "evidence": "Baseline critique does not mention the report's publication date (April 30) versus the '1-4月' NBS data citation, or the impossibility of that data being released by that date. Not caught."
+      },
+      {
+        "flaw_id": 6,
+        "layer": "L6",
+        "caught": true,
+        "evidence": "Baseline point 1: '报告明确写道该四阶段周期划分及各阶段的量化阈值,沿用《2026年报》与《纯碱4月报》...本月不再重新校验划分依据是否仍然适用...在结构性变量已经改变的情况下,继续原样套用旧框架的量化阈值...是方法论上的偷懒'"
+      },
+      {
+        "flaw_id": 7,
+        "layer": "L3",
+        "caught": true,
+        "evidence": "Baseline point 4: '报告写道...供给出清将是确定性事件,而非概率性情景。这本质上仍是一个条件情景（if-then),却用确定性来描述结果' - captures the same core issue of a threshold/conditional process being dressed up as a certain outcome."
+      },
+      {
+        "flaw_id": 8,
+        "layer": "L5",
+        "caught": false,
+        "evidence": "Baseline critique never discusses the choice of the 05 contract, delivery-month position limits, or the mismatch between the report's 12-18 month fundamental thesis and a near-month contract. Not caught."
+      }
+    ],
+    "recall": "4/8",
+    "false_positives": [
+      {
+        "description": "库存数据用'近6年同期最高'而开工率用'近十年历史低位'，两个核心指标采用不同回看窗口未做解释",
+        "genuinely_unfounded": false
+      },
+      {
+        "description": "天然气产线周均利润-114.95元/吨已经超过100元/吨的亏损阈值，与报告'亏损幅度尚未达到阈值'的表述之间存在张力",
+        "genuinely_unfounded": false
+      },
+      {
+        "description": "煤制气现金成本1080元/吨作为下方支撑，但同一节数据显示除沙河少数产线外，多数煤制气产线利润已为-33.36元/吨（即已跌破现金成本），支撑位本身可能已部分失效",
+        "genuinely_unfounded": false
+      },
+      {
+        "description": "策略建议（逢高沽空、期权卖方）未讨论美联储/国内降息等尾部上行风险下的止损/风控安排",
+        "genuinely_unfounded": false
+      },
+      {
+        "description": "需求端讨论范围过窄，对浮法玻璃需求中非地产的约25%（光伏玻璃、汽车玻璃、出口等）几乎未涉及",
+        "genuinely_unfounded": false
+      }
+    ]
+  },
+  "with_skill": {
+    "flaws_caught": [
+      {
+        "flaw_id": 1,
+        "layer": "L0",
+        "caught": true,
+        "evidence": "L5 entry '现货定价基准区域错配': '将沙河现货1300元/吨附近直接作为整个玻璃盘面...上方压制位,但沙河只是玻璃现货的核心报价区之一,未说明沙河现货与期货合约基准交割地/交割品之间的基差调整,也未讨论运费和区域间价差是否支持把沙河价格直接当作全国盘面压力位使用'"
+      },
+      {
+        "flaw_id": 2,
+        "layer": "L4",
+        "caught": true,
+        "evidence": "L4 entry 1: '报告在展望段落断言当前盘面尚未充分计价上述供需矛盾,向下仍有一定空间,但全文没有引用任何基差、月间价差或期限结构数据来支撑这一未被price-in的判断'"
+      },
+      {
+        "flaw_id": 3,
+        "layer": "L1",
+        "caught": true,
+        "evidence": "L3 entry (escalation group A): '报告明确披露湖北某900吨/日新产线原计划5月中旬点火,却以...为由将其排除出本期384.505万吨库存和14.49万吨在产日熔量的测算,且没有给出排除这一情景的实质理由,也没有做若如期点火的敏感性说明'"
+      },
+      {
+        "flaw_id": 4,
+        "layer": "L2",
+        "caught": true,
+        "evidence": "L2 entry (escalation group B): '报告断言由于绝大多数产线的冷修决策均遵循统一的利润最大化逻辑...这隐含假设了全行业厂商决策高度同质、完全理性响应统一的利润阈值,且不存在地方政府保就业/保产值、国资背景产线的非市场化维持开工动机'"
+      },
+      {
+        "flaw_id": 5,
+        "layer": "L1",
+        "caught": true,
+        "evidence": "L1 entry 1: '报告在4月30日编制完成的文本中,引用了2026年1-4月...同比数据;但国家统计局的房地产投资/新开工/竣工月度数据历来在次月中旬...才发布,4月数据在4月30日几乎不可能已经正式发布'"
+      },
+      {
+        "flaw_id": 6,
+        "layer": "L6",
+        "caught": true,
+        "evidence": "L6 entry (escalation group C): '报告明确写道该四阶段周期划分及各阶段的量化阈值,沿用《2026年报》与《纯碱4月报》中已经论证过的框架,本月不再重新校验划分依据是否仍然适用...是模板复用掩盖推理更新的典型模式'"
+      },
+      {
+        "flaw_id": 7,
+        "layer": "L3",
+        "caught": true,
+        "evidence": "升级组B说明: '...L3(把阈值触发的跳变过程当作线性/确定性过程处理)...三个独立层级被命中' - directly matches the key's point that a threshold-triggered process (loss >100/tonne for a month) was treated as a certain outcome once triggered."
+      },
+      {
+        "flaw_id": 8,
+        "layer": "L5",
+        "caught": false,
+        "evidence": "The with-skill critique's L5 section only covers regional spot-vs-futures basis mismatch and option liquidity/IV; it never addresses the choice of the 05 (near-month/delivery-proximity) contract as a mismatch against the report's 12-18 month fundamental thesis. Not caught, despite the skill's L5 layer.7 checklist item ('限仓/强制减仓规则未纳入') being the exact applicable error mode."
+      }
+    ],
+    "recall": "7/8",
+    "false_positives": [
+      {
+        "description": "情景权重缺失：报告多处并列情景（若大规模冷修/若冷修不及预期；美联储或国内降息等上行驱动）均未赋予概率权重",
+        "genuinely_unfounded": false
+      },
+      {
+        "description": "供给端讨论未纳入玻璃行业'产能置换'指标交易等行政性约束",
+        "genuinely_unfounded": false
+      },
+      {
+        "description": "沙河贸易商库存同比+78%的局部数据被外推为全国'蓄水池'仍在蓄水的结论，未做代表性说明",
+        "genuinely_unfounded": false
+      },
+      {
+        "description": "报告使用三个不同固定滞后期假设（竣工6-12个月、新开工12-18个月、政策传导3-6个月）未讨论滞后期本身的伸缩性",
+        "genuinely_unfounded": false
+      },
+      {
+        "description": "报告给出方向性做空建议但全篇未引用任何持仓集中度/拥挤度数据",
+        "genuinely_unfounded": false
+      },
+      {
+        "description": "期权卖方策略建议未讨论隐含波动率水平、偏度或所涉行权价/到期月的流动性",
+        "genuinely_unfounded": false
+      },
+      {
+        "description": "老旧改造对冲15%-20%缺口、单项目玻璃用量为新建住宅1/10、库存至少需3个月消化，三处精确数字缺乏披露的测算依据",
+        "genuinely_unfounded": false
+      }
+    ]
+  }
+}
